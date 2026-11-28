@@ -55,7 +55,7 @@ class GetUpcomingMoviesApiRequestEvent extends GetMoviesEvent {
 
 
 @freezed
-class GetMoviesEvent with _$GetMoviesEvent {
+sealed class GetMoviesEvent with _$GetMoviesEvent {
   const factory GetMoviesEvent.getNowPlayingApiRequestEvent(
   {
     required String language,

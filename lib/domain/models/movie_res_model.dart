@@ -5,7 +5,7 @@ part 'movie_res_model.freezed.dart';
 part 'movie_res_model.g.dart';
 
 @freezed
-class MovieResModel with _$MovieResModel {
+sealed class MovieResModel with _$MovieResModel {
   factory MovieResModel({
     @Default([]) List<Result>? results,
   }) = _MovieResModel;
@@ -15,7 +15,7 @@ class MovieResModel with _$MovieResModel {
 }
 
 @freezed
-class Result with _$Result {
+sealed class Result with _$Result {
   factory Result({
     bool? adult,
     @JsonKey(name: 'backdrop_path') String? backdropPath,
